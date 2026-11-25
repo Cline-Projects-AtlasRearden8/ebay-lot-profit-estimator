@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "ebay-lot-profit-estimator"
+version = "0.1.0"
+description = "Calculate multi-item eBay bundle profits across shipping tiers, promoted listing fees, and packaging costs"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+ebay-lot-profit-estimator = "ebay_lot_profit_estimator.cli:main"
+
+[tool.pytest]
+testpaths = ["tests"]
+addopts = "--tb=short -q"
