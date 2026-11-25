@@ -39,13 +39,13 @@ def parse_args(argv=None) -> argparse.Namespace:
         "--promoted-fee",
         type=float,
         default=0.0,
-        help="Promoted listing fee percentage (0-100, e.g., 5 for 5%)",
+        help="Promoted listing fee percentage (0-100, e.g., 5 for 5 percent)",
     )
     parser.add_argument(
         "--packaging-cost",
         type=float,
         default=0.0,
-        help "Packaging cost per item (e.g., 1.50)",
+        help="Packaging cost per item (e.g., 1.50)",
     )
     parser.add_argument(
         "--shipping-tier",

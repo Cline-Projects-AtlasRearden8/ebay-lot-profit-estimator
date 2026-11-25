@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: ebay-lot-profit-estimator
+Version: 0.1.0
+Summary: Calculate multi-item eBay bundle profits across shipping tiers, promoted listing fees, and packaging costs
+License: MIT
+Requires-Python: >=3.10
+License-File: LICENSE
+Dynamic: license-file

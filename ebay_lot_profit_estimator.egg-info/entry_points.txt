@@ -1,0 +1,2 @@
+[console_scripts]
+ebay-lot-profit-estimator = ebay_lot_profit_estimator.cli:main

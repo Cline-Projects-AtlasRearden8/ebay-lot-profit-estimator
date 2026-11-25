@@ -1,0 +1,29 @@
+[
+  {
+    "quantity": 1,
+    "revenue": 25.0,
+    "shipping_cost": 7.49,
+    "promoted_listing_fee": 0.75,
+    "packaging_cost": 1.5,
+    "gross_profit": 15.26,
+    "per_item_profit": 15.26
+  },
+  {
+    "quantity": 2,
+    "revenue": 50.0,
+    "shipping_cost": 8.99,
+    "promoted_listing_fee": 1.5,
+    "packaging_cost": 3.0,
+    "gross_profit": 36.51,
+    "per_item_profit": 18.25
+  },
+  {
+    "quantity": 3,
+    "revenue": 75.0,
+    "shipping_cost": 10.49,
+    "promoted_listing_fee": 2.25,
+    "packaging_cost": 4.5,
+    "gross_profit": 57.76,
+    "per_item_profit": 19.25
+  }
+]

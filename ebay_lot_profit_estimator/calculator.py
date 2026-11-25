@@ -6,13 +6,17 @@ from dataclasses import dataclass
 from typing import List
 
 
-@dataclass
 class ShippingTier:
     """Represents a shipping tier with flat rate and per-item surcharge."""
 
-    name: str
-    flat_rate: float
-    per_item_surcharge: float
+    def __init__(self, name: str, flat_rate: float, per_item_surcharge: float):
+        self.name = name
+        self.flat_rate = flat_rate
+        self.per_item_surcharge = per_item_surcharge
+
+    def total_cost(self, quantity: int) -> float:
+        """Total shipping cost for given quantity."""
+        return self.flat_rate + self.per_item_surcharge * quantity
 
 
 @dataclass
